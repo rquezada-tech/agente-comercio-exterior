@@ -1,0 +1,66 @@
+"on":
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    name: Tests + evals deterministas
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+
+      - name: Instalar dependencias
+        run: npm ci
+
+      - name: Chequeo de tipos
+        run: npm run tipo
+
+      - name: Tests unitarios
+        run: npm test
+
+      - name: Evals deterministas
+        run: npm run evals:deterministicas
+
+      - name: Validar datos del snapshot
+        run: node scripts/check_data.ts
+
+  diagramas:
+    name: Diagramas Mermaid del README
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Validar bloques Mermaid
+        run: python scripts/check_mermaid.py
+
+  evals-llm:
+    name: Evals end-to-end con MiniMax
+    runs-on: ubuntu-latest
+    needs: [tests]
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event_name == 'push' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+
+      - name: Instalar dependencias
+        run: npm ci
+
+      - name: Evals con LLM
+        env:
+          MINIMAX_API_KEY: ${{ secrets.MINIMAX_API_KEY }}
+        run: npm run evals:llm

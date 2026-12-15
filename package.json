@@ -1,0 +1,31 @@
+{
+  "name": "agente-comercio-exterior",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Demo educativa: agente ReAct + Reflexion que analiza el comercio exterior de Chile con datos de la Aduana. No esta en produccion.",
+  "license": "MIT",
+  "author": "Rodrigo Quezada Lastra <rodrigo.quezada.1985@gmail.com>",
+  "engines": {
+    "node": ">=22.6.0"
+  },
+  "bin": {
+    "agente-comercio": "./src/agente_comercio/cli.ts"
+  },
+  "scripts": {
+    "test": "node --test tests/",
+    "test:watch": "node --test --watch tests/",
+    "tipo": "tsc --noEmit",
+    "consultar": "node src/agente_comercio/cli.ts consultar",
+    "datos": "node src/agente_comercio/cli.ts datos",
+    "acuerdo": "node src/agente_comercio/cli.ts acuerdo",
+    "evals": "node evals/run_evals.ts",
+    "evals:deterministas": "node evals/run_evals.ts --deterministicos",
+    "evals:llm": "node evals/run_evals.ts --llm",
+    "refresh": "node scripts/refresh_data.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  }
+}

@@ -1,0 +1,28 @@
+# Dependencias
+node_modules/
+package-lock.json.bak
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Build
+dist/
+build/
+*.tsbuildinfo
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editors
+.vscode/
+.idea/
+
+# Datos generados (los .json del snapshot SI se versionan)
+data/*.tmp

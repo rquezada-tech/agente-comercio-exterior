@@ -1,0 +1,19 @@
+{
+  "descargado": "2026-12-15",
+  "anio": 2026,
+  "registrosExportaciones": 66942,
+  "filasAcuerdos": 31,
+  "fuentes": {
+    "exportaciones": {
+      "dataset": "Comercio Exterior",
+      "resourceId": "f6fe6014-e353-4bc6-bd5d-762511a4dd57",
+      "url": "https://datos.gob.cl/dataset/comercio-exterior2"
+    },
+    "acuerdos": {
+      "dataset": "Acuerdo Comerciales Vigentes",
+      "resourceId": "b11d989e-20a6-44f7-bddb-07df7f020272",
+      "url": "https://datos.gob.cl/dataset/2938"
+    }
+  },
+  "aviso": "Proyecto de demostracion educativa. No esta en produccion. Los datos son un snapshot; la fuente oficial se actualiza periodicamente."
+}

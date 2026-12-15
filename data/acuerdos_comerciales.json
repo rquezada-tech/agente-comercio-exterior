@@ -1,0 +1,250 @@
+[
+ {
+  "_id": 1,
+  "Pais o grupo de paises": "AUSTRALIA",
+  "Tipo de Acuerdo": "TRATADO DE LIBRE COMERCIO",
+  "Fecha firma": "30/07/2008",
+  "Entrada en vigencia": "06/03/2009",
+  "Publicacion Diario Oficial": "06/03/2009"
+ },
+ {
+  "_id": 2,
+  "Pais o grupo de paises": "BOLIVIA",
+  "Tipo de Acuerdo": "ACUERDO DE COMPLEMENTACION ECONOMICA Nº 22",
+  "Fecha firma": "06/04/1993",
+  "Entrada en vigencia": "30/06/1993",
+  "Publicacion Diario Oficial": "30/06/1993"
+ },
+ {
+  "_id": 3,
+  "Pais o grupo de paises": "CANADA",
+  "Tipo de Acuerdo": "TRATADO DE LIBRE COMERCIO",
+  "Fecha firma": "05/12/1996",
+  "Entrada en vigencia": "05/07/1997",
+  "Publicacion Diario Oficial": "05/07/1997"
+ },
+ {
+  "_id": 4,
+  "Pais o grupo de paises": "CHINA",
+  "Tipo de Acuerdo": "TRATADO DE LIBRE COMERCIO",
+  "Fecha firma": "18/11/2005",
+  "Entrada en vigencia": "01/10/2006",
+  "Publicacion Diario Oficial": "23/09/2006"
+ },
+ {
+  "_id": 5,
+  "Pais o grupo de paises": "COLOMBIA",
+  "Tipo de Acuerdo": "TRATADO DE LIBRE COMERCIO",
+  "Fecha firma": "27/11/2006",
+  "Entrada en vigencia": "08/05/2009",
+  "Publicacion Diario Oficial": "08/05/2009"
+ },
+ {
+  "_id": 6,
+  "Pais o grupo de paises": "COREA ",
+  "Tipo de Acuerdo": "TRATADO DE LIBRE COMERCIO",
+  "Fecha firma": "15/02/2003",
+  "Entrada en vigencia": "01/04/2004",
+  "Publicacion Diario Oficial": "01/04/2004"
+ },
+ {
+  "_id": 7,
+  "Pais o grupo de paises": "COSTA RICA (TLC  CHILE-CENTROAMERICA)",
+  "Tipo de Acuerdo": "PROTOCOLO BILATERAL TRATADO DE LIBRE COMERCIO",
+  "Fecha firma": "18/10/1999",
+  "Entrada en vigencia": "14/02/2002",
+  "Publicacion Diario Oficial": "14/02/2002"
+ },
+ {
+  "_id": 8,
+  "Pais o grupo de paises": "CUBA",
+  "Tipo de Acuerdo": "ACUERDO DE ALCANCE PARCIAL",
+  "Fecha firma": "20/12/1999",
+  "Entrada en vigencia": "27/06/2008",
+  "Publicacion Diario Oficial": "28/08/2008"
+ },
+ {
+  "_id": 9,
+  "Pais o grupo de paises": "ECUADOR",
+  "Tipo de Acuerdo": "ACUERDO DE ASOCIACION ECONOMICA ",
+  "Fecha firma": "10/03/2008",
+  "Entrada en vigencia": "25/01/2010",
+  "Publicacion Diario Oficial": "16/02/2010"
+ },
+ {
+  "_id": 10,
+  "Pais o grupo de paises": "EFTA (3)",
+  "Tipo de Acuerdo": "TRATADO DE LIBRE COMERCIO",
+  "Fecha firma": "26/06/2003",
+  "Entrada en vigencia": "01/12/2004",
+  "Publicacion Diario Oficial": "01/12/2004"
+ },
+ {
+  "_id": 11,
+  "Pais o grupo de paises": "EL SALVADOR (TLC  CHILE-CENTROAMERICA)",
+  "Tipo de Acuerdo": "PROTOCOLO BILATERAL TRATADO DE LIBRE COMERCIO",
+  "Fecha firma": "30/11/2000",
+  "Entrada en vigencia": "01/06/2002",
+  "Publicacion Diario Oficial": "01/06/2002"
+ },
+ {
+  "_id": 12,
+  "Pais o grupo de paises": "ESTADOS UNIDOS ",
+  "Tipo de Acuerdo": "TRATADO DE LIBRE COMERCIO",
+  "Fecha firma": "06/06/2003",
+  "Entrada en vigencia": "01/01/2004",
+  "Publicacion Diario Oficial": "31/12/2003"
+ },
+ {
+  "_id": 13,
+  "Pais o grupo de paises": "GUATEMALA (TLC  CHILE-CENTROAMERICA)",
+  "Tipo de Acuerdo": "PROTOCOLO BILATERAL TRATADO DE LIBRE COMERCIO",
+  "Fecha firma": "07/12/2007",
+  "Entrada en vigencia": "23/03/2010",
+  "Publicacion Diario Oficial": "Sin fecha"
+ },
+ {
+  "_id": 14,
+  "Pais o grupo de paises": "HONDURAS  (TLC  CHILE-CENTROAMERICA)",
+  "Tipo de Acuerdo": "PROTOCOLO BILATERAL TRATADO DE LIBRE COMERCIO",
+  "Fecha firma": "22/11/2005",
+  "Entrada en vigencia": "19/07/2008",
+  "Publicacion Diario Oficial": "28/08/2008"
+ },
+ {
+  "_id": 15,
+  "Pais o grupo de paises": "INDIA",
+  "Tipo de Acuerdo": "ACUERDO DE ALCANCE PARCIAL",
+  "Fecha firma": "08/03/2006",
+  "Entrada en vigencia": "17/08/2007",
+  "Publicacion Diario Oficial": "18/08/2007"
+ },
+ {
+  "_id": 16,
+  "Pais o grupo de paises": "JAPON",
+  "Tipo de Acuerdo": "ACUERDO DE ASOCIACION ECONOMICA",
+  "Fecha firma": "27/03/2007",
+  "Entrada en vigencia": "03/09/2007",
+  "Publicacion Diario Oficial": "03/09/2007"
+ },
+ {
+  "_id": 17,
+  "Pais o grupo de paises": "MALASIA",
+  "Tipo de Acuerdo": "TRATADO DE LIBRE COMERCIO",
+  "Fecha firma": "13/11/2010",
+  "Entrada en vigencia": "18/04/2012",
+  "Publicacion Diario Oficial": "18/04/2012"
+ },
+ {
+  "_id": 18,
+  "Pais o grupo de paises": "MERCOSUR (1)",
+  "Tipo de Acuerdo": "ACUERDO DE COMPLEMENTACION ECONOMICA Nº 35",
+  "Fecha firma": "25/06/1996",
+  "Entrada en vigencia": "01/10/1996",
+  "Publicacion Diario Oficial": "04/10/1996"
+ },
+ {
+  "_id": 19,
+  "Pais o grupo de paises": "MEXICO",
+  "Tipo de Acuerdo": "ACUERDO DE ASOCIACION ECONOMICA",
+  "Fecha firma": "17/04/1998",
+  "Entrada en vigencia": "31/07/1999",
+  "Publicacion Diario Oficial": "31/07/1999"
+ },
+ {
+  "_id": 20,
+  "Pais o grupo de paises": "NICARAGUA (TLC  CHILE-CENTROAMERICA)",
+  "Tipo de Acuerdo": "PROTOCOLO BILATERAL TRATADO DE LIBRE COMERCIO",
+  "Fecha firma": "22/02/2011",
+  "Entrada en vigencia": "19-10-2012\n",
+  "Publicacion Diario Oficial": "Sin fecha"
+ },
+ {
+  "_id": 21,
+  "Pais o grupo de paises": "P-4 (4)",
+  "Tipo de Acuerdo": "ACUERDO DE ASOCIACION ECONOMICA",
+  "Fecha firma": "18/07/2005",
+  "Entrada en vigencia": "08/11/2006",
+  "Publicacion Diario Oficial": "08/11/2006"
+ },
+ {
+  "_id": 22,
+  "Pais o grupo de paises": "PANAMA",
+  "Tipo de Acuerdo": "TRATADO DE LIBRE COMERCIO",
+  "Fecha firma": "27/06/2006",
+  "Entrada en vigencia": "07/03/2008",
+  "Publicacion Diario Oficial": "07/03/2008"
+ },
+ {
+  "_id": 23,
+  "Pais o grupo de paises": "PERU",
+  "Tipo de Acuerdo": "TRATADO DE LIBRE COMERCIO",
+  "Fecha firma": "22/08/2006",
+  "Entrada en vigencia": "01/03/2009",
+  "Publicacion Diario Oficial": "28/02/2009"
+ },
+ {
+  "_id": 24,
+  "Pais o grupo de paises": "TURQUIA",
+  "Tipo de Acuerdo": "TRATADO DE LIBRE COMERCIO",
+  "Fecha firma": "14/07/2009",
+  "Entrada en vigencia": "01/03/2011",
+  "Publicacion Diario Oficial": "01/03/2011"
+ },
+ {
+  "_id": 25,
+  "Pais o grupo de paises": "UNION EUROPEA (2)",
+  "Tipo de Acuerdo": "ACUERDO DE ASOCIACION ECONOMICA",
+  "Fecha firma": "18/11/2002",
+  "Entrada en vigencia": "01/02/2003",
+  "Publicacion Diario Oficial": "01/02/2003"
+ },
+ {
+  "_id": 26,
+  "Pais o grupo de paises": "VENEZUELA",
+  "Tipo de Acuerdo": "ACUERDO DE COMPLEMENTACION ECONOMICA Nº 23",
+  "Fecha firma": "02/04/1993",
+  "Entrada en vigencia": "01/07/1993",
+  "Publicacion Diario Oficial": "30/06/1993"
+ },
+ {
+  "_id": 27,
+  "Pais o grupo de paises": null,
+  "Tipo de Acuerdo": null,
+  "Fecha firma": null,
+  "Entrada en vigencia": null,
+  "Publicacion Diario Oficial": null
+ },
+ {
+  "_id": 28,
+  "Pais o grupo de paises": "(1) El Mercado Común del Sur está integrado por Argentina, Paraguay y Uruguay. Chile participa como país asociado.",
+  "Tipo de Acuerdo": null,
+  "Fecha firma": null,
+  "Entrada en vigencia": null,
+  "Publicacion Diario Oficial": null
+ },
+ {
+  "_id": 29,
+  "Pais o grupo de paises": "(2) Los países miembros de la Unión Europea son Alemania, Austria, Bélgica, Dinamarca, España, Finlandia, Francia, Grecia, Italia, Irlanda, Luxemburgo, Paíes Bajos, Portugal, Reino Unido, Suecia, Chipre, Eslovaquia, Eslovenia, Estonia, Hungria, Letonia,  Lituania, Malta, Polonia, República Checa, Rumania y Bulgaria.",
+  "Tipo de Acuerdo": null,
+  "Fecha firma": null,
+  "Entrada en vigencia": null,
+  "Publicacion Diario Oficial": null
+ },
+ {
+  "_id": 30,
+  "Pais o grupo de paises": "(3) La Asociación Europea de Libre Comercio (EFTA) está integrada por Islandia, Liechtenstein, Noruega y Suiza.",
+  "Tipo de Acuerdo": null,
+  "Fecha firma": null,
+  "Entrada en vigencia": null,
+  "Publicacion Diario Oficial": null
+ },
+ {
+  "_id": 31,
+  "Pais o grupo de paises": "(4) Pacífico - 4 integrado por Chile, Nueva Zelanda, Singapur y Brunei Darussalam.",
+  "Tipo de Acuerdo": null,
+  "Fecha firma": null,
+  "Entrada en vigencia": null,
+  "Publicacion Diario Oficial": null
+ }
+]
