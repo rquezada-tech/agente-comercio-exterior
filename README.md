@@ -435,6 +435,12 @@ flowchart LR
 | Exportaciones 2026 | 66.942 registros | Aduana de Chile vía datos.gob.cl (CKAN, dataset *Comercio Exterior*) |
 | Acuerdos comerciales vigentes | 26 tratados | datos.gob.cl, dataset *Acuerdo Comerciales Vigentes* |
 
+El snapshot de exportaciones se versiona en **formato compacto**: los campos de
+texto repetidos (producto, región, país, unidad) se guardan una sola vez en un
+diccionario y cada fila guarda el índice. Sin pérdida de información y **2,7 MB
+en vez de 21,3 MB**, lo que mantiene el repo clonable rápido. El loader acepta
+también el formato plano.
+
 Cada registro trae: código de producto, producto, región de origen, país
 destino, unidad, volumen y USD FOB.
 
